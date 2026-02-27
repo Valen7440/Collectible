@@ -54,13 +54,13 @@ class Collectible(commands.GroupCog):
                     f"{collectible.description}\n\n"
                     f"Price: **{currency_emoji} {'Free' if collectible.price is None else collectible.price} "
                     f"{currency_settings.display_name(collectible.price)}**\n"
-                    f"### Requirements\n"
+                    f"**__Requirements:__**\n"
                 )
             else:
                 desc = (
                     f"Price: **{currency_emoji} {'Free' if collectible.price is None else collectible.price} "
                     f"{currency_settings.display_name(collectible.price)}**\n"
-                    f"### Requirements\n"
+                    f"**__Requirements:__**\n"
                 )
 
             if collectible.is_not_requirements:
